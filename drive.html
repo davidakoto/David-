@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Drive Transport</title>
+  <link rel="stylesheet" href="hawah.css">
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-sA+4wQYf8bLkG6f8b8B2a0T3qk5Q5p1b8t+3f5p5mXM=" crossorigin=""/>
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">David Drive</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#booking">Book a Ride</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Reliable Transport, Anytime Anywhere</h2>
+    <p>Fast, safe, and affordable transport across the city and beyond.</p>
+    <button onclick="scrollToBooking()">Book Now</button>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>City Rides</h3>
+        <p>Quick and affordable rides within the city.</p>
+      </div>
+      <div class="card">
+        <h3>Airport Transfers</h3>
+        <p>Comfortable pickups and drop-offs to the airport.</p>
+      </div>
+      <div class="card">
+        <h3>Long Distance</h3>
+        <p>Travel comfortably to other regions with our premium vehicles.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="booking">
+    <h2>Book a Ride</h2>
+    <div class="booking-grid">
+      <div class="map-column">
+        <div id="map" aria-label="Pickup map" tabindex="0"></div>
+        <p class="map-hint">Click on the map to choose a pickup point, or search in the field.</p>
+      </div>
+
+      <form id="bookingForm" class="form-column">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" required>
+
+  <label for="pickup">Pickup Location:</label>
+  <input list="pickup-list" type="text" id="pickup" placeholder="Select on map or type an address" autocomplete="off" required>
+  <datalist id="pickup-list"></datalist>
+
+        <label for="destination">Destination:</label>
+        <input type="text" id="destination" placeholder="Enter destination" autocomplete="off" required>
+
+        <label for="datetime">Date & Time:</label>
+        <input type="datetime-local" id="datetime" required>
+
+        <!-- hidden fields to hold lat/lng for pickup -->
+        <input type="hidden" id="pickup_lat">
+        <input type="hidden" id="pickup_lng">
+
+        <button type="submit">Confirm Booking</button>
+        <p id="confirmationMsg" class="confirmation"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@daviddrive.com</p>
+    <p>Phone: +233 20 843 2291</p>
+    <p>Location: Accra, Ghana</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 David Drive Transport. All rights reserved.</p>
+  </footer>
+
+  <script src="lu.js"></script>
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-o9N1j7kGk3Q9w8s+g3Q2KpQ5GQ5R5Y5s6mY5R5s6kT4=" crossorigin=""></script>
+</body>
+</html>

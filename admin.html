@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bookings Admin - David Drive</title>
+  <link rel="stylesheet" href="hawah.css">
+  <style>
+    .admin-container{max-width:1000px;margin:24px auto;padding:12px}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:8px;border:1px solid #ddd;text-align:left}
+    .controls{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+    .small-btn{padding:6px 10px;border-radius:6px;border:none;background:#004aad;color:#fff;cursor:pointer}
+    .danger{background:#c0392b}
+  </style>
+</head>
+<body>
+  <div class="admin-container">
+    <h1>Bookings Admin</h1>
+    <div class="controls">
+      <button id="refreshBtn" class="small-btn">Refresh</button>
+      <span id="status" style="color:#666"></span>
+    </div>
+
+    <div id="listWrap">
+      <table id="bookingsTable">
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Pickup</th><th>Destination</th><th>Date/Time</th><th>Coords</th><th>Actions</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
